@@ -30,4 +30,8 @@
 
 ---
 
-<img src="content/footer.svg" width="800" alt="Website and LinkedIn">
+<p align="center">
+  <a href="https://www.thomasfoydel.com/"><img src="content/website-link.svg" alt="WEBSITE"></a>
+  <img src="content/footer-divider.svg" alt="·" width="12" height="32">
+  <a href="https://www.linkedin.com/in/thomasfoydel"><img src="content/linkedin-link.svg" alt="LINKEDIN"></a>
+</p>
