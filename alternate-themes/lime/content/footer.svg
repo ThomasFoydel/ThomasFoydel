@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64">
+  <style>
+    text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    a { fill: #B8D94A; text-decoration: none; }
+    a:hover { fill: #C4C9C2; }
+  </style>
+  <path d="M250 12 H550" stroke="#30382b" stroke-width="1"/>
+  <a href="https://thomasfoydel.com">
+    <text x="365" y="43" text-anchor="end">WEBSITE</text>
+  </a>
+  <circle cx="400" cy="38" r="2" fill="#B8D94A"/>
+  <a href="https://www.linkedin.com/in/thomasfoydel">
+    <text x="435" y="43" text-anchor="start">LINKEDIN</text>
+  </a>
+</svg>
