@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110">
+  <title>CLEAN BREAK</title>
+  <defs>
+    <clipPath id="cyan-slice">
+      <rect x="20" y="26" width="460" height="9"/>
+    </clipPath>
+    <clipPath id="violet-slice">
+      <rect x="20" y="37" width="460" height="9"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title {
+      fill: #FFFFFF;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .description {
+      fill: #BDBDBD;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+    }
+    .cyan-glitch {
+      fill: #E53935;
+      opacity: 0;
+      animation: glitch-cyan 7.3s steps(1, end) infinite;
+      animation-delay: -2.60s;
+    }
+
+.cyan-block-glitch {
+  fill: #E53935;
+  opacity: 0;
+  animation: glitch-block-cyan 5s steps(1, end) infinite;
+}
+.violet-block-glitch {
+  fill: #B71C1C;
+  opacity: 0;
+  animation: glitch-block-violet 5s steps(1, end) infinite;
+}
+.violet-glitch {
+      fill: #B71C1C;
+      opacity: 0;
+      animation: glitch-violet 7.3s steps(1, end) infinite;
+      animation-delay: -2.60s;
+    }
+
+@keyframes glitch-block-cyan {
+  0%, 51.9%, 57.1%, 100% {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateX(0);
+  }
+  52% { opacity: 1; clip-path: inset(12% 0 69% 0); transform: translateX(-5px); }
+  52.7% { clip-path: inset(48% 0 39% 0); transform: translateX(8px); }
+  53.4% { clip-path: inset(25% 0 66% 0); transform: translateX(-9px); }
+  54.1% { clip-path: inset(66% 0 17% 0); transform: translateX(4px); }
+  54.8% { clip-path: inset(8% 0 82% 0); transform: translateX(-7px); }
+  55.5% { clip-path: inset(39% 0 48% 0); transform: translateX(10px); }
+  56.2% { clip-path: inset(72% 0 9% 0); transform: translateX(-3px); }
+  56.8% { opacity: 0.7; clip-path: inset(29% 0 64% 0); transform: translateX(6px); }
+}
+
+
+@keyframes glitch-block-violet {
+  0%, 51.9%, 57.1%, 100% {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateX(0);
+  }
+  52% { opacity: 0.8; clip-path: inset(58% 0 25% 0); transform: translateX(6px); }
+  52.9% { clip-path: inset(17% 0 73% 0); transform: translateX(-10px); }
+  53.6% { clip-path: inset(76% 0 8% 0); transform: translateX(4px); }
+  54.3% { clip-path: inset(35% 0 53% 0); transform: translateX(-6px); }
+  55% { clip-path: inset(5% 0 84% 0); transform: translateX(9px); }
+  55.7% { clip-path: inset(61% 0 21% 0); transform: translateX(-4px); }
+  56.4% { clip-path: inset(28% 0 62% 0); transform: translateX(7px); }
+  56.8% { opacity: 0.6; clip-path: inset(46% 0 43% 0); transform: translateX(-3px); }
+}
+
+@keyframes glitch-cyan {
+      0%, 54%, 64%, 100% { opacity: 0; transform: translateX(0); }
+      55% { opacity: .9; transform: translateX(-5px); }
+      55.25% { opacity: .8; transform: translateX(4px); }
+      56.5% { opacity: .9; transform: translateX(-3px); }
+      57.25% { opacity: .7; transform: translateX(3px); }
+      58% { opacity: .9; transform: translateX(-2px); }
+      58.75% { opacity: .5; transform: translateX(2px); }
+      59.5% { opacity: 0; }
+    }
+    @keyframes glitch-violet {
+      0%, 54%, 64%, 100% { opacity: 0; transform: translateX(0); }
+      55% { opacity: .8; transform: translateX(5px); }
+      55.25% { opacity: .9; transform: translateX(-4px); }
+      56.5% { opacity: .8; transform: translateX(3px); }
+      57.25% { opacity: .9; transform: translateX(-3px); }
+      58% { opacity: .6; transform: translateX(2px); }
+      58.75% { opacity: .4; transform: translateX(-2px); }
+      59.5% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cyan-glitch, .violet-glitch,
+      .cyan-block-glitch, .violet-block-glitch {
+        animation: none;
+        opacity: 0;
+      }
+    }
+  </style>
+  <rect width="800" height="110" rx="10" fill="#151515"/>
+  <rect x=".5" y=".5" width="799" height="109" rx="9.5" fill="none" stroke="#383838"/>
+  <rect width="3" height="110" rx="1.5" fill="#E53935"/>
+  <path d="M24 1 H776" stroke="#E53935" stroke-opacity=".12"/>
+  <text class="title" x="30" y="43">CLEAN BREAK</text>
+  <text class="title cyan-glitch" x="30" y="43" clip-path="url(#cyan-slice)">CLEAN BREAK</text>
+  <text class="title violet-glitch" x="30" y="43" clip-path="url(#violet-slice)">CLEAN BREAK</text>
+<text class="title cyan-block-glitch" x="30" y="43" clip-path="url(#cyan-slice)">CLEAN BREAK</text>
+<text class="title violet-block-glitch" x="30" y="43" clip-path="url(#violet-slice)">CLEAN BREAK</text>
+  <text class="description" x="30" y="70">A drum machine built with the MERN stack, Tone.js, and React Spring animations.</text>
+</svg>
